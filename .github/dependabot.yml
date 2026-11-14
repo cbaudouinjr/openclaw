@@ -134,7 +134,9 @@ updates:
 
   # Docker base images
   - package-ecosystem: docker
-    directory: /
+    directories:
+      - /
+      - /.devcontainer
     schedule:
       interval: weekly
     cooldown:
